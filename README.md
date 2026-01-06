@@ -1,5 +1,18 @@
 # 🔍 Fake Social Media Account Detection using ML and Blockchain
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fake-account-detection-blockchain-4yaevpfsymeahq8mkhnevw.streamlit.app/)
+
+This project detects fake social media accounts using Machine Learning and stores reported fake accounts in a blockchain.
+
+---
+
+## ▶️ Live Demo
+You can try the app online here:  
+👉 [Click to open the app](https://fake-account-detection-blockchain-4yaevpfsymeahq8mkhnevw.streamlit.app/)
+
+
+# 🔍 Fake Social Media Account Detection using ML and Blockchain
+
 This project detects fake social media accounts using **Machine Learning** and securely stores reported fake accounts using **Blockchain technology** to ensure data immutability and tamper resistance.
 
 ---
